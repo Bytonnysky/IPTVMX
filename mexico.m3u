@@ -107,19 +107,23 @@ https://cdn.global.elektamedia.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/master.m3u
 #EXTINF:-1 tvg-logo="https://arc.cms.elektamedia.com/media/uploads/channel/96f47b4f-6559-4b01-b3cb-4e5ea5d3ae36/channel-icon/2026/03/23/1774305986670-qtfeqq-primired.png" group-title="Anime",Primired Anime (América Latina)
 https://cdn.global.elektamedia.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-logo="https://neotch.com/wp-content/uploads/2019/11/animash-instagram-e1756949508579-720x720.png" group-title="Anime",Animash
-http://38.7.195.44:8000/play/a0ce
+http://181.78.121.15:8000/play/a00h/index.m3u8
 #EXTINF:-1 tvg-logo="https://neotch.com/wp-content/uploads/2019/11/animash-instagram-e1756949508579-720x720.png" group-title="Anime",Animash [Opc.2]
 http://38.210.105.10:8000/play/a07p/index.m3u8
 #EXTINF:-1 tvg-logo="https://neotv.energeek.cl/assets/img/channels/max-anime-3-c.png" group-title="Anime",Max Anime (América Latina)
 https://cdnlive.klicgo.net/maxanime/live/playlist_dvr.m3u8
-#EXTINF:-1 tvg-id="AZTV" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/11/06/23/1793981903574/a81c20e9ef21_480_270.jpeg" group-title="Anime",Anime TV (América Latina)
+#EXTINF:-1 tvg-id="" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/11/06/23/1793981903574/a81c20e9ef21_480_270.jpeg" group-title="Anime",Anime TV (América Latina)
 https://live-evg13.tv360.bitel.com.pe/bitel/animetv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://televisao.tv/images/anime-tv.jpg" group-title="Anime",Anime TV (BR)
+http://190.108.93.156:1234/play/estr/index.m3u8
 #EXTINF:-1 tvg-logo="https://gia.tv/streams/pstream/209474.png?1794536202" group-title="Anime",Delmi
 https://183.giatvcdn.com/giatvplayout7/giatv-209474/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://gia.tv/streams/pstream/210634.png?1794536393" group-title="Anime",Delmi TV
 https://183.giatvcdn.com/giatvplayout7/giatv-210634/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://gia.tv/streams/pstream/210596.png?1794536467" group-title="Anime",Delmi Galicia
 https://183.giatvcdn.com/giatvplayout7/giatv-210596/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://tse2.mm.bing.net/th/id/OIP.lmS5ExjCXUs5uftZJyk1RgHaHa?r=0&pid=Api" group-title="Anime",Nica+
+https://cdn.kift.live/live/nica/index.m3u8
 #EXTINF:-1 tvg-logo="https://janimotion.com/brand/janimotion-mark.svg" group-title="Anime",Janimotion (América Latina)
 https://janimotion.com/hls/janimotion/index.m3u8
 #EXTINF:-1 tvg-id="Locomotion" tvg-logo="https://web.archive.org/web/20240509182044if_/https://pbs.twimg.com/profile_images/1744338643957780480/24Kv02RD_400x400.jpg" group-title="Anime",Canal Locomotion - Primera señal [No 24/7]
@@ -323,7 +327,7 @@ https://76af1d7e277b46a58a41c188c3ea4117.mediatailor.us-east-1.amazonaws.com/v1/
 #EXTINF:-1 tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/06/03/1767644988528/aceceab14c39_480_270.png" group-title="Cine / Películas", Creo Latino
 https://live-evg5.tv360.bitel.com.pe/bitel/CreoLatinoSRT/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://provider-static.plex.tv/epg/cms/production/48f00403-c73e-4fd5-9303-c3095bc5dcfa/Cine-Estrella-Horizontal-1920-x-1080_-_Erick_Ramirez.jpg" group-title="Cine / Películas", Cine Estrella
-https://aegis-cloudfront-1.tubi.video/e1921b21-6cd6-4b21-bb46-832cbb74485c/playlist.m3u8
+https://amg00567-estrellamedia-cineestrella-lgus-urymg.amagi.tv/playlist/amg00567-estrellamedia-cineestrella-lgus/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/5WLzqRXY/Latino-Classic-TV.png" group-title="Cine / Películas", Latino Classic TV
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4d419a88-a62c-496f-b8a1-984e746f8259/manifest.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/7xdSqFSk/CINE-EN-ESPANOL.png" group-title="Cine / Películas", Cine en Español
@@ -871,9 +875,11 @@ http://186.148.182.83:8000/play/a08e/index.m3u8
 http://186.148.175.138:8000/play/a075
 #EXTINF:-1 tvg-id="Citytv.gt" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/ed/Citytv_2009.svg/revision/latest?cb=20250922183431" group-title="Entretenimiento Premium", CityTV SD [Opc.3]
 http://152.231.29.139:8000/play/a0fr/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/rliwD3S.png" group-title="Entretenimiento Premium",Canal 9 SD (Nicaragua)
+http://179.60.224.196:8000/play/a0ge/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Entretenimiento Premium",Canal 9 
 http://181.119.83.235:8000/play/C062/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Entretenimiento Premium",Canal 9 
+#EXTINF:-1 tvg-logo="" group-title="Entretenimiento Premium",Canal 9 [Opc.2]
 http://190.97.251.144:8000/play/a02g/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Entretenimiento Premium",Nueve 
 http://38.65.175.84:8000/play/a0ql/index.m3u8
@@ -2011,7 +2017,7 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01074-fueltv-fueltvuses-lgmx/playli
 #EXTINF:-1 tvg-logo="https://i.ibb.co/yF8nfM9c/5-Tennis-Plus-Horizontal-Default-Art-3840x2160px-v4.png" group-title="Deportes", Tennis + (EE.UU.) [EN]
 https://amg01935-amg01935c1-amgplt0165.playout.now3.amagi.tv/playlist/amg01935-amg01935c1-amgplt0165/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/gMhWB50y/OIP.png" group-title="Deportes", Women's Sports Network (EE.UU.) [EN]
-https://aegis-cloudfront-1.tubi.video/e974981b-bbcd-42a3-a6c1-6c25e14f10bd/playlist.m3u8
+https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3b76-630fa9e577ec3866def38fa2.m3u8?x-plex-token=PAJPssNuqYz84qKe6xog
 #EXTINF:-1 tvg-logo="https://www.sportstribal.tv/home/wp-content/uploads/2023/08/mtrspt1.png" group-title="Deportes", MTRSPT1 (EE.UU.) [EN]
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg02873-kravemedia-mtrspt1-lges/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/mrw1gJPG/racer-og-cover.png" group-title="Deportes", Racer International (EE.UU.) [EN]
