@@ -458,7 +458,7 @@ http://45.130.161.15:8000/play/a03j/index.m3u8
 #EXTINF:-1 tvg-id="UniversalComedy.ni" tvg-logo="https://i.imgur.com/avBL8pQ.png" group-title="Cine / Películas Premium",Universal Comedy SD [Opc.2]
 http://192.141.98.91:8000/play/a209/index.m3u8
 #EXTINF:-1 tvg-id="UniversalComedy.ni" tvg-logo="https://i.imgur.com/avBL8pQ.png" group-title="Cine / Películas Premium",Universal Comedy HD [Opc.3]
-http://187.245.231.227:8000/play/a0ou/index.m3u8
+http://38.236.184.24:8000/play/a059/index.m3u8
 #EXTINF:-1 tvg-id="UniversalCrime.ni" tvg-logo="https://i.imgur.com/OwSlGMu.png" group-title="Cine / Películas Premium",Universal Crime HD
 http://45.228.234.62:8000/play/a05v/index.m3u8
 #EXTINF:-1 tvg-id="UniversalCrime.ni" tvg-logo="https://i.imgur.com/OwSlGMu.png" group-title="Cine / Películas Premium",Universal Crime HD [Opc.2]
@@ -524,7 +524,7 @@ http://181.78.4.253:11003/play/a0cq/index.m3u8
 #EXTINF:-1 tvg-id="WarnerChannel.sv" group-title="Cine / Películas Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png",Warner Channel HD [Opc.2]
 http://201.240.104.137:8000/play/wch/index.m3u8
 #EXTINF:-1 tvg-id="WarnerChannel.sv" group-title="Cine / Películas Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png",Warner Channel SD [Opc.3]
-http://45.5.116.228:8000/play/a07j/index.m3u8
+http://191.97.62.126:9000/play/a076/index.m3u8
 #EXTINF:-1 tvg-id="Cinecanal.sv" group-title="Cine / Películas Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png",Cinecanal HD 
 http://186.148.196.100:8000/play/a02o
 #EXTINF:-1 tvg-id="Cinecanal.sv" group-title="Cine / Películas Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png",Cinecanal HD [Opc.2]
@@ -600,7 +600,7 @@ http://45.130.161.15:8000/play/a04l/index.m3u8
 #EXTINF:-1 tvg-id="StarChannel.sv" group-title="Cine / Películas Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png",STAR Channel HD 
 http://186.148.196.67:8800/play/a0gx
 #EXTINF:-1 tvg-id="StarChannel.sv" group-title="Cine / Películas Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png",STAR Channel HD [EN/LAT] [Opc.2]
-http://190.119.168.226:4000/play/a0e1/index.m3u8
+http://181.119.233.211:8000/play/a02r
 #EXTINF:-1 tvg-id="StarChannel.sv" group-title="Cine / Películas Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png",STAR Channel HD [Opc.3]
 http://186.148.196.51:8000/play/a01x
 #EXTINF:-1 tvg-id="FX.sv" group-title="Cine / Películas Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png",FX SD 
@@ -622,9 +622,9 @@ http://186.148.175.138:8000/play/a055
 #EXTINF:-1 tvg-logo="https://i.imgur.com/B5UN7C8.png" group-title="Cine / Películas Premium",Azteca Cinema HD [Opc.3]
 http://186.148.196.100:8000/play/a013
 #EXTINF:-1 tvg-id="DePelicula.sv" tvg-logo="https://i.imgur.com/aksM8pa.png" group-title="Cine / Películas Premium",De Película SD 
-http://190.119.168.226:4000/play/a0dg/index.m3u8
+http://209.14.98.42:8000/play/a0x0/index.m3u8
 #EXTINF:-1 tvg-id="DePelicula.sv" group-title="Cine / Películas Premium" tvg-logo="https://i.imgur.com/aksM8pa.png",De Película HD [Opc.2]
-http://190.83.9.222:8000/play/ca049/index.m3u8
+http://181.119.177.253:8000/play/a0dr/index.m3u8
 #EXTINF:-1 tvg-id="DePelicula.sv" group-title="Cine / Películas Premium" tvg-logo="https://i.imgur.com/aksM8pa.png",De Película SD [Opc.3]
 http://167.249.29.104:8000/play/a09j/index.m3u8
 #EXTINF:-1 tvg-id="CineMexicano.gt" tvg-logo="https://i.imgur.com/qHtOVRO.png" group-title="Cine / Películas Premium",CINE MEXICANO HD
